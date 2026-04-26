@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de Escalonamento</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Simulador de Escalonamento de Processos</h1>
+    <p>FCFS &nbsp;·&nbsp; SJN &nbsp;·&nbsp; SRTF &nbsp;·&nbsp; Round Robin</p>
+  </header>
+
+  <!-- ============ ENTRADA ============ -->
+  <div class="card">
+    <h2>Processos</h2>
+    <table id="process-table">
+      <thead>
+        <tr>
+          <th>Processo</th>
+          <th>Chegada</th>
+          <th>Burst</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <!-- linhas geradas por JS -->
+      </tbody>
+    </table>
+
+    <div class="controls">
+      <button id="btn-add">+ Adicionar processo</button>
+      <button id="btn-run" class="primary">▶ Simular</button>
+      <div class="quantum-group">
+        <label for="quantum">Quantum (RR):</label>
+        <input type="number" id="quantum" value="2" min="1">
+      </div>
+    </div>
+    <div class="error-msg" id="error-msg"></div>
+  </div>
+
+  <!-- ============ RESULTADOS ============ -->
+  <div id="results">
+    <div class="card">
+      <h2>Resultados</h2>
+
+      <div class="algo-section" id="sec-fcfs"></div>
+      <div class="algo-section" id="sec-sjn"></div>
+      <div class="algo-section" id="sec-srtf"></div>
+      <div class="algo-section" id="sec-rr"></div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
